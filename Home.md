@@ -1,5 +1,3 @@
-# About GetMyShop
-
 GetMyShop is modelled after [500 Shops](www.500shops.com). It is  a platform for anyone who wishes to have an online merchant platform to do so without having to develop a new application from scratch.
 
 ## 1.0 Why GetMyShop?

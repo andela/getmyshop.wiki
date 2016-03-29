@@ -12,6 +12,7 @@ These rules are adopted from [the AngularJS commit convention](https://docs.goog
   * [Message body](#message-body)
   * [Message footer](#message-footer)
     * [Referencing issues](#referencing-issues)
+
 Goals
 -----
 * allow generating CHANGELOG.md by script

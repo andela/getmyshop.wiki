@@ -4,9 +4,9 @@ GetMyShop is modelled after [500 Shops](www.500shops.com). It is  a platform for
 
 One may ask why GetMyShop is being built when other platforms of this type exist. The truth is - GetMyShop is special for the following reasons:
 
-### 1.1 Free and Open Source
+### 1.1 Open Source
 
-Like most projects at Andela, GetMyShop is free and Open Source. Anyone capable of modifying it to taste can use it without costs.
+Like most projects at Andela, GetMyShop is Open Source. Anyone can contribute to making it robust.
 
 ### 1.2 Social Networking
 

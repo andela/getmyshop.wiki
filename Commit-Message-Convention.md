@@ -131,3 +131,11 @@ or in case of multiple issues:
 ```
 Closes #123, #245, #992
 ```
+### Sample commit message
+
+fix(footer): align social media buttons
+
+Space the social media buttons in the footer evenly.
+When a user is on any page, he/she should see social media buttons in the footer displayed properly.
+
+closes #12345

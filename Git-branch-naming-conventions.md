@@ -51,23 +51,3 @@ The description of the PR should contain the following headings and correspondin
 **Example**
 
 ![](https://raw.githubusercontent.com/andela/bestpractices/master/img/git-naming.png?token=AC9QsnjNVgWJ5S72C2CVIs1q7iKbukwYks5W7_JbwA%3D%3D)
-
-### Commits
-
-Atomic commits should be made with the format:
-
-```
-[story-type #[pivotal-tracker-id]] Description of task that has been implemented.
-```
-
-`story-type` - Indicates the context of the branch. Should be one of:
-
-- Feature
-- Bug
-- Chore
-
-**Example**
-
-```
-[Feature #111504652] Add status code assertion in tests
-```

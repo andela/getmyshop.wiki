@@ -4,7 +4,7 @@ Based on the type of story, different formats have been outlined.
 #### Feature Story  
 This should contain the following information
 
-Title: (one line describing the story)
+```Title: (one line describing the story)
  
 Narrative:
 As a <type of user>  
@@ -18,7 +18,7 @@ Given <context>
   And <some more context>...  
 When  <event>  
 Then  <outcome>  
-  And <another outcome>...
+  And <another outcome>...```
 
 
 **Example**  

@@ -4,104 +4,98 @@ Based on the type of story, different formats have been outlined.
 #### Feature Story  
 This should contain the following information
 
-**Title**: (one line describing the story)
+Title: (one line describing the story)
  
-**Narrative**  
-As a <type of user>
+Narrative:
+As a <type of user>  
 I want <some goal> 
 so that <some reason>
  
-**Acceptance Criteria: (presented as Scenarios)**
+Acceptance Criteria: (presented as Scenarios)  
 
-**Scenario:** Title
-Given <context>
-  And <some more context>...
-When  <event>
-Then  <outcome>
+Scenario: Title  
+Given <context>  
+  And <some more context>...  
+When  <event>  
+Then  <outcome>  
   And <another outcome>...
 
 
-**Example**
-Story Title: Users should be able to add item to cart.
+**Example**  
+Story Title: Users should be able to add an item to cart.  
 
-As a Shopper
-I want to put items in my shopping cart
-So that I can manage items before I check out.
+As a Shopper  
+I want to put items in my shopping cart  
+So that I can manage items before I check out.  
 
-Scenario 1:
-Given I’m a logged-in User
-When I go to the Item page
-And I click “Add item to cart”
-Then the quantity of items in my cart should go up
-And my subtotal should increment
+Scenario 1:  
+Given I’m a logged-in User  
+When I go to the Item page  
+And I click “Add item to cart”  
+Then the quantity of items in my cart should go up  
+And my subtotal should increment  
 And the warehouse inventory should decrement 
 
-Scenario 2:
-Where necessary, the story should provide more scenarios that cover other edge cases. For example, Scenario 2 would continue as:
+Scenario 2:  
+Where necessary, the story should provide more scenarios that cover other edge cases. For example, Scenario 2 would continue as:  
 
-Given that I’m an unauthenticated user
-When I go to the item page
-And I click “Add item to cart”
+Given that I’m an unauthenticated user  
+When I go to the item page  
+And I click “Add item to cart”  
 Then I should be prompted to Log in.
 
-**Rules**
+Note: Every story title should include the word ‘should’ as opposed to ‘can’. e.g. It’s unclear whether the story “User can delete comment” is a feature or a bug. “User should be able to delete comment” or “User should not be able to delete comment” are much clearer: the former is a feature, the latter a bug.
 
-Every story title should include the word ‘should’ as opposed to ‘can’. e.g. It’s unclear whether the story “User can delete comment” is a feature or a bug. “User should be able to delete comment” or “User should not be able to delete comment” are much clearer: the former is a feature, the latter a bug.
-
-#### Bug Story
+#### Bug Story  
 This should contain the following information:
 
-**Title**
+Title  
 A short description of the bug.
 
-**Description**
+Description  
 What is currently happening? What should be happening?
 
-**Instructions**
+Instructions  
 Outline the steps to reproduce/show the bug.
 
-**Resources**
+Resources  
 Include screenshots and other assets to help explain/show the bug.
 
 Example
 ***
 
-**Title:** Unwanted spaces should not appear between product images.
+Title: Unwanted spaces should not appear between product images.
 
-**Expected **
+Expected  
 When users view the pages containing the product images, each row should contain 4 images per row. 
 
-**Instructions To Display Bug**
-Visit any of the category pages and scroll to the product images.
+Instructions To Display Bug  
+Visit any of the category pages and scroll to the product images.  
 Some rows should display unwanted spaces in between the products.
 
-**References**
+References  
 Attach a screenshot of the error caused by the bug if applicable.
 
 #### Chore Story
 This should include the following information
 
-**Title** 
+Title   
 A short description of what needs to be done.
 
-**Description** 
+Description  
 Why is it needed? Does it help the team go faster or is it a dependency that could cause problems in the codebase if it’s not done?
 
-**Resources**
+Resources  
 Including instructions, additional context, or other assets that help execute the chore.
 
 Example
 ***
 
-**Title**
+Title  
 Create wireframes from pages.
 
-**Description**
+Description  
 Wireframes will bring clarity to the proposed features to be implemented and serve as guide as to where the elements will appear on the page.
 
-**Resources**
+Resources  
 The wireframes should be built based on features approved by the Product owner.
-
-
-***
-****

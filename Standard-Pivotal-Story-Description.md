@@ -53,6 +53,7 @@ Note: Every story title should include the word ‘should’ as opposed to ‘ca
 #### Bug Story  
 This should contain the following information:
 
+```bash
 Title  
 A short description of the bug.
 
@@ -64,7 +65,9 @@ Outline the steps to reproduce/show the bug.
 
 Resources  
 Include screenshots and other assets to help explain/show the bug.
+```
 
+```bash
 **Example**
 
 Title: Unwanted spaces should not appear between product images.
@@ -78,10 +81,12 @@ Some rows should display unwanted spaces in between the products.
 
 References  
 Attach a screenshot of the error caused by the bug if applicable.
+```
 
 #### Chore Story
 This should include the following information
 
+```bash
 Title   
 A short description of what needs to be done.
 
@@ -90,9 +95,11 @@ Why is it needed? Does it help the team go faster or is it a dependency that cou
 
 Resources  
 Including instructions, additional context, or other assets that help execute the chore.
+```
 
 **Example**
 
+```bash
 Title  
 Create wireframes from pages.
 
@@ -101,3 +108,4 @@ Wireframes will bring clarity to the proposed features to be implemented and ser
 
 Resources  
 The wireframes should be built based on features approved by the Product owner.
+```

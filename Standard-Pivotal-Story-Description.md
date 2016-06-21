@@ -98,8 +98,6 @@ Resources
 Including instructions, additional context, or other assets that help execute the chore.
 ```
 
-**Example**
-
 ```bash
 Title  
 Create wireframes from pages.

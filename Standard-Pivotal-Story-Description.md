@@ -23,7 +23,7 @@ Then  <outcome>
 ```
 
 
-**Example**  
+**Example:**  
  
 ```bash 
 Story Title: Users should be able to add an item to cart.  
@@ -67,7 +67,7 @@ Outline the steps to reproduce/show the bug.
 Resources  
 Include screenshots and other assets to help explain/show the bug.
 ```
-**Example**
+**Example:**
 
 ```bash
 Title: Unwanted spaces should not appear between product images.

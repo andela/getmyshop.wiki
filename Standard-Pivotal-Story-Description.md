@@ -20,6 +20,8 @@ Given <context>
 When  <event>  
 Then  <outcome>  
   And <another outcome>...
+
+Branch name: Adhere to the branch naming convention for GetMyShop.
 ```
 
 
@@ -43,10 +45,13 @@ And the warehouse inventory should decrement
 Scenario 2:  
 Where necessary, the story should provide more scenarios that cover other edge cases. For example, Scenario 2 would continue as:  
 
-Given that I’m an unauthenticated user  
+Given I’m an unauthenticated user  
 When I go to the item page  
 And I click “Add item to cart”  
 Then I should be prompted to Log in.
+
+Branch Name
+ft-shopping-cart-121946821
 ```
 
 Note: Every story title should include the word ‘should’ as opposed to ‘can’. e.g. It’s unclear whether the story “User can delete comment” is a feature or a bug. “User should be able to delete comment” or “User should not be able to delete comment” are much clearer: the former is a feature, the latter a bug.
@@ -81,6 +86,9 @@ Some rows should display unwanted spaces in between the products.
 
 References  
 Attach a screenshot of the error caused by the bug if applicable.
+
+Branch Name
+fx-product-image-css-error-121944512
 ```
 
 #### Chore Story
@@ -103,8 +111,11 @@ Title
 Create wireframes from pages.
 
 Description  
-Wireframes will bring clarity to the proposed features to be implemented and serve as guide as to where the elements will appear on the page.
+Wireframes will bring clarity to the proposed features to be implemented and serve as a guide as to where the elements will appear on the page.
 
 Resources  
 The wireframes should be built based on features approved by the Product owner.
-```
+
+Branch Name
+ch-create-wireframes-121946821
+````

@@ -23,7 +23,8 @@ Then  <outcome>
 ```
 
 
-**Example**  
+**Example** 
+```bash 
 Story Title: Users should be able to add an item to cart.  
 
 As a Shopper  
@@ -45,6 +46,7 @@ Given that I’m an unauthenticated user
 When I go to the item page  
 And I click “Add item to cart”  
 Then I should be prompted to Log in.
+```
 
 Note: Every story title should include the word ‘should’ as opposed to ‘can’. e.g. It’s unclear whether the story “User can delete comment” is a feature or a bug. “User should be able to delete comment” or “User should not be able to delete comment” are much clearer: the former is a feature, the latter a bug.
 

@@ -4,7 +4,8 @@ Based on the type of story, different formats have been outlined.
 #### Feature Story  
 This should contain the following information
 
-```Title: (one line describing the story)
+```bash
+Title: (one line describing the story)
  
 Narrative:
 As a <type of user>  

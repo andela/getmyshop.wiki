@@ -19,7 +19,8 @@ Given <context>
   And <some more context>...  
 When  <event>  
 Then  <outcome>  
-  And <another outcome>...```
+  And <another outcome>...
+```
 
 
 **Example**  

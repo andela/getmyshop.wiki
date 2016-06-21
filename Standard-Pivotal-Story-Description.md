@@ -61,8 +61,7 @@ Outline the steps to reproduce/show the bug.
 Resources  
 Include screenshots and other assets to help explain/show the bug.
 
-Example
-***
+**Example**
 
 Title: Unwanted spaces should not appear between product images.
 
@@ -88,8 +87,7 @@ Why is it needed? Does it help the team go faster or is it a dependency that cou
 Resources  
 Including instructions, additional context, or other assets that help execute the chore.
 
-Example
-***
+**Example**
 
 Title  
 Create wireframes from pages.

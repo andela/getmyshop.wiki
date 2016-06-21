@@ -4,9 +4,9 @@ Based on the type of story, different formats have been outlined.
 #### Feature Story  
 This should contain the following information
 
-**Title** :(one line describing the story)
+**Title**: (one line describing the story)
  
-**Narrative**
+**Narrative**  
 As a <type of user>
 I want <some goal> 
 so that <some reason>

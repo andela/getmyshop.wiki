@@ -67,10 +67,9 @@ Outline the steps to reproduce/show the bug.
 Resources  
 Include screenshots and other assets to help explain/show the bug.
 ```
-
-```bash
 **Example**
 
+```bash
 Title: Unwanted spaces should not appear between product images.
 
 Expected  

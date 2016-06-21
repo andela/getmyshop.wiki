@@ -23,7 +23,8 @@ Then  <outcome>
 ```
 
 
-**Example** 
+**Example**  
+ 
 ```bash 
 Story Title: Users should be able to add an item to cart.  
 

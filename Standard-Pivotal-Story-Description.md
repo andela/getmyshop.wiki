@@ -97,6 +97,7 @@ Why is it needed? Does it help the team go faster or is it a dependency that cou
 Resources  
 Including instructions, additional context, or other assets that help execute the chore.
 ```
+**Example:**
 
 ```bash
 Title  

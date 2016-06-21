@@ -1,16 +1,17 @@
-### Based on the type of story, different formats have been outlined.
+### Pivotal Story Format
+Based on the type of story, different formats have been outlined.
 
-#### Feature Story: 
+## Feature Story 
 This should contain the following information
 
-### Title (one line describing the story)
+**Title** (one line describing the story)
  
-### Narrative: 
+**Narrative**
 As a <type of user>
 I want <some goal> 
 so that <some reason>
  
-### Acceptance Criteria: (presented as Scenarios)
+**Acceptance Criteria: (presented as Scenarios)**
 
 ### Scenario: Title
 Given <context>
@@ -91,9 +92,9 @@ Including instructions, additional context, or other assets that help execute th
 ## Title
 Create wireframes from pages.
 
-### Description
+**Description**
 Wireframes will bring clarity to the proposed features to be implemented and serve as guide as to where the elements will appear on the page.
 
-### Resources
+**Resources**
 The wireframes should be built based on features approved by the Product owner.
 

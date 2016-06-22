@@ -21,7 +21,8 @@ When  <event>
 Then  <outcome>  
   And <another outcome>...
 
-Branch name: Adhere to the branch naming convention for GetMyShop.
+Branch name  
+Adhere to the branch naming convention for GetMyShop.
 ```
 
 
@@ -71,6 +72,9 @@ Outline the steps to reproduce/show the bug.
 
 Resources  
 Include screenshots and other assets to help explain/show the bug.
+
+Branch name  
+Adhere to the branch naming convention for GetMyShop.
 ```
 **Example:**
 
@@ -109,6 +113,9 @@ Including instructions, additional context, or other assets that help execute th
 
 Acceptance Criteria
 These should include conditions that must be met for the chore to be accepted.
+
+Branch name(If applicable) 
+Adhere to the branch naming convention for GetMyShop.
 ```
 **Example:**
 

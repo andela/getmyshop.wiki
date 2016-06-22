@@ -1,5 +1,5 @@
-### Pivotal Story Format
-Based on the type of story, different formats have been outlined.
+### Pivotal Tracker Story Format
+Based on the story type, different formats have been outlined.
 
 #### Feature Story  
 This should contain the following information

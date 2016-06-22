@@ -77,8 +77,11 @@ Include screenshots and other assets to help explain/show the bug.
 ```bash
 Title: Unwanted spaces should not appear between product images.
 
+Issue
+Number of products showing per row is inconsistent.
+
 Expected  
-When users view the pages containing the product images, each row should contain 4 images per row. 
+When users view the pages containing the products, each row should contain 4 products per row. 
 
 Instructions To Display Bug  
 Visit any of the category pages and scroll to the product images.  
@@ -108,13 +111,17 @@ Including instructions, additional context, or other assets that help execute th
 
 ```bash
 Title  
-Create wireframes from pages.
+Create wireframes for pages.
 
 Description  
 Wireframes will bring clarity to the proposed features to be implemented and serve as a guide as to where the elements will appear on the page.
 
 Resources  
 The wireframes should be built based on features approved by the Product owner.
+
+Acceptance Criteria
+1. Wireframe for shop creation page.
+2. Wireframe for shop owners dashboard.
 
 Branch Name
 ch-create-wireframes-121946821

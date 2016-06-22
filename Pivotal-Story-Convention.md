@@ -116,9 +116,6 @@ Including instructions, additional context, or other assets that help execute th
 Title  
 Create wireframes for pages.
 
-Description  
-Wireframes will bring clarity to the proposed features to be implemented and serve as a guide as to where the elements will appear on the page.
-
 Description
 Wireframes will serve as a guide for the design of the shop creation page and shop owners dashboard.
 

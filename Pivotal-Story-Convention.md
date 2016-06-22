@@ -117,7 +117,8 @@ Description
 Wireframes will bring clarity to the proposed features to be implemented and serve as a guide as to where the elements will appear on the page.
 
 Resources  
-The wireframes should be built based on features approved by the Product owner.
+1. Documentation for identified required features.
+2. www.moqups.com 
 
 Acceptance Criteria
 1. Wireframe for shop creation page.

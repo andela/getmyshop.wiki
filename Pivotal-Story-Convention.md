@@ -104,11 +104,11 @@ A short description of what needs to be done.
 Description  
 Why is it needed? Does it help the team go faster or is it a dependency that could cause problems in the codebase if it’s not done?
 
-Acceptance Criteria
-These should include resources that would be needed to carry out the story.
-
 Resources  
 Including instructions, additional context, or other assets that help execute the chore.
+
+Acceptance Criteria
+These should include resources that would be needed to carry out the story.
 ```
 **Example:**
 
@@ -126,7 +126,6 @@ Resources
 Acceptance Criteria
 1. Wireframe for shop creation page which should include the Shop name, description and Shop address.
 2. Wireframe for shop owners dashboard which should include features approved for shop owners by the PO.
-3. A wiki containing screenshot of the wireframes
 
 Branch Name
 ch-create-wireframes-121946821

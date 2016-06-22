@@ -1,7 +1,6 @@
-**Release requirements**
-
-Businesses can set up shop and connect with customers easily:  
-   **Features to be implemented:**  
+## Release requirements
+### Businesses can set up shop and connect with customers easily:  
+Features to be implemented:
 * Businesses can create shops( shop owners register)
 * Shop owners should have unique domain names for their shops
 * Shop owners can add tags to shop
@@ -18,14 +17,14 @@ Businesses can set up shop and connect with customers easily:
 * Shop owners can view financial records of their shops
 * Businesses can pack up shops (i.e. delete accounts)
  
-Customer Service Mechanisms  
-**Features to be implemented:**  
+### Customer Service Mechanisms  
+Features to be implemented:
 * User can chat with an active customer service rep
 * User can fill out inquiry forms about shop
 * FAQ section for shop
 
-Finding and Promoting Shops  
-**Features to be implemented:**  
+### Finding and Promoting Shops  
+Features to be implemented:  
 * Users can search for a shop via name, product or tag name
 * Users can see newly created shops
 * Users can see trending shops

@@ -119,13 +119,17 @@ Create wireframes for pages.
 Description  
 Wireframes will bring clarity to the proposed features to be implemented and serve as a guide as to where the elements will appear on the page.
 
+Description
+Wireframes will serve as a guide for the design of the shop creation page and shop owners dashboard.
+
 Resources  
-1. Documentation for identified required features.
+1. Release required document.
 2. www.moqups.com 
 
 Acceptance Criteria
-1. Wireframe for shop creation page.
-2. Wireframe for shop owners dashboard.
+1. Wireframe for shop creation page which should include the Shop name, description and Shop address.
+2. Wireframe for shop owners dashboard which should include features approved for shop owners by the PO.
+3. A wiki containing screenshot of the wireframes
 
 Branch Name
 ch-create-wireframes-121946821

@@ -114,7 +114,7 @@ These should include conditions that must be met for the chore to be accepted.
 
 ```bash
 Title  
-Create wireframes for pages.
+Create wireframes for shop creation and shop-owners dashboard
 
 Description
 Wireframes will serve as a guide for the design of the shop creation page and shop owners dashboard.

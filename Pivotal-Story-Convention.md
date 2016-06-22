@@ -78,7 +78,7 @@ Include screenshots and other assets to help explain/show the bug.
 Title: Unwanted spaces should not appear between product images.
 
 Issue
-Number of products showing per row is inconsistent.
+The number of products showing per row is inconsistent.
 
 Expected  
 When users view the pages containing the products, each row should contain 4 products per row. 
@@ -108,7 +108,7 @@ Resources
 Including instructions, additional context, or other assets that help execute the chore.
 
 Acceptance Criteria
-These should include resources that would be needed to carry out the story.
+These should include conditions that must be met for the chore to be accepted.
 ```
 **Example:**
 
@@ -124,9 +124,6 @@ Resources
 2. www.moqups.com 
 
 Acceptance Criteria
-1. Wireframe for shop creation page which should include the Shop name, description and Shop address.
+1. Wireframe for shop creation page which should include the Shop name, description, and address.
 2. Wireframe for shop owners dashboard which should include features approved for shop owners by the PO.
-
-Branch Name
-ch-create-wireframes-121946821
 ````

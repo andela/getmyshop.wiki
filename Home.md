@@ -37,25 +37,19 @@ This is the Shop Owners end. It should have the following features:
 
 Shop Owners should be able to sign up in a fashion that is as easy as possible. Hassles involved should be as low as possible. This is one way not to discourage people from using the platform.
 
-#### 2.2.2 Multiple Users
-
-The users under the Shop Owners Section should be more than one. Each has different capabilities as it moves from the Manager through the Store Keeper to the Delivery Agent.
-
-Therefore, these users will have different dashboards with some having more contents than the other.
-
-#### 2.2.3 Analytics
+#### 2.2.2 Analytics
 
 Shop Owners  should have analytics for their shops. This range from the costs of goods sold, the quantities of goods remaining and other data relating to mercantile business one can think of.
 
-#### 2.2.4 Domain Names
+#### 2.2.3 Domain Names
 
 On opening an account as a shop owner with GetMyShop, your domain will appear as a subdomain of GetMyShop. An example is ```myshop.getmyshop.com```. Shop owners unwilling to use the default domain name can change it.
 
-#### 2.2.5 Themes
+#### 2.2.4 Themes
 
 Shop owners should be able to have different themes to choose from. Themes can also be edited. This will ensure that shops are unique in design and feel. This is a strong reason to have shops with GetMyShop.
 
-#### 2.2.6 Integrations
+#### 2.2.5 Integrations
 
 Depending on the need of the Shop Owner, integrations to cater for specific needs may be added. This could be for payment, integration to external social media etc. 
 

@@ -104,6 +104,9 @@ A short description of what needs to be done.
 Description  
 Why is it needed? Does it help the team go faster or is it a dependency that could cause problems in the codebase if it’s not done?
 
+Acceptance Criteria
+These should include resources that would be needed to carry out the story.
+
 Resources  
 Including instructions, additional context, or other assets that help execute the chore.
 ```

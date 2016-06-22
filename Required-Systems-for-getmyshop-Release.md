@@ -1,7 +1,7 @@
 **Release requirements**
 
 1. Businesses can set up shop and connect with customers easily:  
-   **Features to be implemented:**
+   **Features to be implemented:**  
 * Businesses can create shops( shop owners register)
 * Shop owners should have unique domain names for their shops
 * Shop owners can add tags to shop

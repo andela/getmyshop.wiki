@@ -91,7 +91,7 @@ Instructions To Display Bug
 Visit any of the category pages and scroll to the product images.  
 Some rows should display unwanted spaces in between the products.
 
-References  
+Resources  
 Attach a screenshot of the error caused by the bug if applicable.
 
 Branch Name
